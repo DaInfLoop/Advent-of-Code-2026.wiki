@@ -1,4 +1,3 @@
-# Day 1
 Day 1 was easier than I expected, but obviously also AoC had just started, so I might be overstating it.
 
 ## Part 1
