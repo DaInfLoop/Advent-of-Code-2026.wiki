@@ -1,0 +1,1 @@
+Something new I'll be doing different from the previous Advent of Codes is writing an explanation of my thought process per day. On the sidebar you can view each day.
